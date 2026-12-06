@@ -1,0 +1,24 @@
+# Java compiled files
+*.class
+bin/
+build/
+
+# Eclipse settings
+.settings/
+.project
+.classpath
+
+# Server files
+.metadata/
+
+# Logs
+*.log
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
